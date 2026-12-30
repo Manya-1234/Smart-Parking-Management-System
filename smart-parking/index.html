@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPMS parking prototype</title>
+<meta name="claude:search" content="Smart Parking Management System student prototype. Reserve a bay on a colour coded slot map, check in and out with a QR pass, pay a mock bill, manage slots and tariffs, and run test cases.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="margin:0">
+<main>
+<header><div><h1>Smart Parking (SPMS)</h1><div style="color:var(--mut)">Lab prototype · hardware and payments are simulated</div></div>
+<div class="row"><b id="clock"></b><button data-skip="5">+5 min</button><button data-skip="15">+15 min</button><button data-skip="60">+1 hr</button><button id="reset">Reset demo</button></div></header>
+<div class="row" id="stats"></div>
+<div class="row" id="tabs" role="tablist" style="margin:12px 0"></div>
+<div id="msg" class="msg" role="status">Start in Driver: pick a green slot (or leave it on auto) and reserve.</div>
+<div class="cols">
+<div><section class="card"><h2>Live slot map</h2><div class="row" id="legend"></div><div id="map"></div></section></div>
+<div id="panel"></div>
+</div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="logic.js"></script>
+<script src="tests.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
