@@ -1,4 +1,4 @@
-/* Layout: status strip, tabs, then map beside action panel (stacks on phone) */
+
 :root{--bg:#eef1f4;--card:#fff;--fg:#17202b;--mut:#5b6777;--line:#d3d9e1;--acc:#1f4fd1;--g:#1d8a4a;--y:#e0a800;--r:#cc3a35;--x:#8a93a0}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12161c;--card:#1b212a;--fg:#e8edf3;--mut:#9aa6b5;--line:#2f3844;--acc:#7ea2ff;color-scheme:dark}}
 :root[data-theme="dark"]{--bg:#12161c;--card:#1b212a;--fg:#e8edf3;--mut:#9aa6b5;--line:#2f3844;--acc:#7ea2ff;color-scheme:dark}

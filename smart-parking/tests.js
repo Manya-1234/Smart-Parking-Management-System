@@ -1,4 +1,4 @@
-/* ===== TEST CASES (Practical 11 & 12) ===== */
+
 function runTests(){
   const car=(s,o={})=>reserve(s,{name:'Test',plate:'UP14AB1234',type:'4W',...o});
   const parked=(mins,type='4W')=>{const s=newState(),b=car(s,{type}).booking;checkIn(s,b.token);s.offset+=mins;return {s,b}};

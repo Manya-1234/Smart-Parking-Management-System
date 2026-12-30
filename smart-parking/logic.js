@@ -1,4 +1,4 @@
-/* ===== CORE LOGIC (backend ka kaam) ===== */
+
 const MIN=60000, EARLY=10, HOLD=30, FREE=15;
 function newState(){
   const slots=[];
